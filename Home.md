@@ -10,7 +10,7 @@ TeamsAI Planner is a lightweight Microsoft Teams bot that helps groups stay orga
 
 ### Reminders 
 – schedule reminders for upcoming deadlines or events
-
+https://elizabethtown.webhook.office.com/webhookb2/fb11fa2e-f658-4830-aa47-fface2cd4bbd@1d884f12-a0d7-42f0-8b15-3a91c853bcb5/IncomingWebhook/b89032bae71e4d919f5159a804f2097a/9f0756d0-2fad-4999-8996-9b676f0f055d/V2kVmdEPzd7Z0oLGr5k8S6QaYaAXEU6LPvsJByn45npN41
 
 The goal is to keep the app simple, useful, and easy to deploy in a school or team environment.
 
